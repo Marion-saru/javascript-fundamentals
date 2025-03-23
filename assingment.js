@@ -56,3 +56,39 @@ function checkAge(age) {
 console.log(checkAge(16));
 console.log(checkAge(36));
 console.log(checkAge(70));
+
+
+
+console.log("Task 3: ")
+// Task 3: Functions and scope
+// Function that calculates the area of a shape
+
+function calculateArea(shape, dimension1, dimension2){
+
+    let calcArea =true;         //function scope
+
+    if (shape === "rectangle"){
+        return dimension1 *dimension2;
+    }
+
+    else if (shape === "circle"){
+        return Math.PI * dimension1 *dimension1;
+    }
+
+    else if (shape ==="triangle"){
+        return (dimension1 *dimension2) / 2;
+    }
+
+    else{
+        return "invalid shape"
+    }
+}
+
+// Call the function with different arguments and log the results.
+console.log("Area of rectangle is: " + calculateArea("rectangle", 6, 4) + "cm²");
+console.log("Area of circle is: " + calculateArea("circle", 8) + "cm²");
+console.log("Area of triangle is: " + (calculateArea("triangle", 4,6)+ "cm²"));
+
+//Demonstrate function scope by declaring a variable inside the function and attempting to access it outside.
+
+//console.log(calcArea);            ReferenceError: calcArea is not defined... this error appears because calcArea cannot be accessed outside its scope
