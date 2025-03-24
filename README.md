@@ -69,7 +69,7 @@ git push origin <branch_name>
 
 [Open Github](https://github.com/Marion-Saru)
 
-#### Tutorial will help you setup your README.md
+#### Tutorial that will help you setup your README.md file
 
 [Click here](https://www.freecodecamp.org/news/how-to-write-a-good-readme-file/)
 
